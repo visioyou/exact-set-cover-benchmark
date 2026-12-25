@@ -1,4 +1,6 @@
 [![make.fun · u-luna-dev-exact-set-cover-benchmark-python-1efc1918](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/visioyou/exact-set-cover-benchmark/rank.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/visioyou/exact-set-cover-benchmark/reward.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 
 # Exact Set Cover Benchmark (Python)
 
@@ -52,4 +54,3 @@ printf '1\n5 4\n3 0 1 2\n2 2 3\n2 3 4\n3 0 2 4\n' | python3 -P -s main.py
 
 Input format: first line `T` (number of instances); per instance a line
 `U M` followed by `M` lines `k e1 ... ek` describing each subset.
-Output: `T` lines, the exact minimum cover size per instance or `-1`.
