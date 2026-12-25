@@ -54,3 +54,4 @@ printf '1\n5 4\n3 0 1 2\n2 2 3\n2 3 4\n3 0 2 4\n' | python3 -P -s main.py
 
 Input format: first line `T` (number of instances); per instance a line
 `U M` followed by `M` lines `k e1 ... ek` describing each subset.
+Output: `T` lines, one exact minimum (or `-1`) per instance.
